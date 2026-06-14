@@ -1,0 +1,23 @@
+{
+  "name": "portfolio-playwright-tests",
+  "version": "1.0.0",
+  "description": "Playwright UI tests for Margit Viigi portfolio.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "browsers:install": "playwright install chromium"
+  },
+  "keywords": [
+    "playwright",
+    "ui-testing",
+    "portfolio"
+  ],
+  "author": "Margit Viigi",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.53.0"
+  }
+}
